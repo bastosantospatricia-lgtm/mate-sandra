@@ -1,0 +1,7 @@
+# Solo se usa si conectas este repositorio a Netlify. GitHub Pages lo ignora.
+[build]
+  command = "bundle exec jekyll build --baseurl ''"
+  publish = "_site"
+
+[build.environment]
+  RUBY_VERSION = "3.3.4"

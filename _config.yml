@@ -1,38 +1,61 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole site, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing these this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'jekyll serve'. If you change this file, please restart the server process.
+# ============================================================
+#  MATE SANDRA - Configuración general del sitio
+#  Cambia solo lo que está entre comillas.
+#  Respeta los espacios del inicio de cada línea.
+# ============================================================
 
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.github_repo }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-title: Just the Class
-tagline: A Jekyll template for course websites
-description: A modern, highly customizable, responsive Jekyll template for course websites
-author: Kevin Lin
-baseurl: '/just-the-class' # the subpath of your site, e.g. /blog
-url: 'https://kevinl.info' # the base hostname & protocol for your site, e.g. http://example.com
-exclude: ["Gemfile", "Gemfile.lock", "LICENSE"]
+title: "Mate Sandra"
+tagline: "Matemáticas de 6° a 11°"
+description: "Sitio oficial de la asignatura Matemáticas"
+author: "Profesora Sandra"
+lang: "es-CO"
+timezone: "America/Bogota"
 
-# Theme settings
+# --- Dirección del sitio ---
+url: "https://bastosantospatricia-lgtm.github.io"
+baseurl: "/mate-sandra" # debe ser igual al nombre del repositorio
+
+# --- Datos de la profesora (se muestran en Inicio y Contacto) ---
+profesora:
+  nombre: "Profesora Sandra [Apellido pendiente]"
+  correo: "correo.pendiente@ejemplo.com"
+  institucion: "Nombre de la institución (pendiente)"
+  atencion: "Horario de atención pendiente"
+  lugar: "Salón o sala de profesores (pendiente)"
+
+# --- Marca ---
+logo: "/assets/images/logo.svg"
+favicon_ico: "/assets/images/favicon.ico"
+color_scheme: matesandra
+
+# --- Enlace "Editar esta página" al final de cada página ---
+gh_edit_link: true
+gh_edit_link_text: "✏️ Editar esta página (solo la profesora)"
+gh_edit_repository: "https://github.com/bastosantospatricia-lgtm/mate-sandra"
+gh_edit_branch: "main"
+gh_edit_view_mode: "edit"
+
+# --- Tema (no hace falta cambiar nada de aquí hacia abajo) ---
 remote_theme: just-the-docs/just-the-docs@v0.12.0
-color_scheme: light
+plugins:
+  - jekyll-remote-theme
 search_enabled: true
 heading_anchors: true
 permalink: pretty
-aux_links:
-  Kevin Lin:
-    - 'https://kevinl.info'
-  Just the Class on GitHub:
-    - 'https://github.com/kevinlin1/just-the-class'
-footer_content:
+back_to_top: true
+back_to_top_text: "Volver arriba"
+footer_content: >-
+  Mate Sandra · Hecho con la plantilla
+  <a href="https://github.com/kevinlin1/just-the-class">Just the Class</a>
+  de Kevin Lin (licencia MIT).
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - netlify.toml
+  - vendor/
 
 # Collections for website data
 collections:

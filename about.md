@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About
+published: false # página de ejemplo de la plantilla; se conserva sin publicar
 description: >-
     Course policies and information.
 ---

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Staff
+published: false # muestra personal ficticio de la plantilla; se reemplaza por contact.md
 description: A listing of all the course staff members.
 ---
 
